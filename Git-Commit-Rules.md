@@ -10,7 +10,7 @@
 🎉 | Init | 프로젝트 초기화 | 🎉 Init: 최초 커밋
 🔧 | Setup | 환경 설정 관련 변경 | 🔧 Setup: .gitignore 및 requirements.txt 설정
 🏗 | Build | 프로젝트 구조 변경 | 🏗 Build: 프로젝트 폴더 구조 변경
-✨ | Feature | 새로운 기능 추가 | ✨ Feature: 사용자 인증 기능 추가
+✨ | Feature | 새로운 기능 추가 | ✨ Feat: 사용자 인증 기능 추가
 🐛 | Fix | 버그 수정 | 🐛 Fix: 토큰 만료 문제 해결
 ♻️ | Refactor | 코드 리팩토링 (기능 변경 없음) | ♻️ Refactor: 인증 로직 개선
 🚀 | Deploy | 배포 관련 작업 | 🚀 Deploy: 프로덕션 배포 준비
